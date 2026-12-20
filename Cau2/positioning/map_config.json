@@ -1,0 +1,25 @@
+{
+  "grid": {
+    "width_m": 8.0,
+    "height_m": 8.0,
+    "unit": "meters"
+  },
+  "rssi_model": {
+    "default_rssi_1m": -48.0,
+    "path_loss_n": 2.0,
+    "ema_alpha": 0.15,
+    "map_span_m": 8.0,
+    "stale_timeout_s": 10.0
+  },
+  "nodes": [
+    { "id": 1, "name": "DA26_N1", "x": 0.0, "y": 8.0, "room": "Phòng 4", "sensor": "AHT20", "bus": "I2C0 (PB00/PB01, 0x38)" },
+    { "id": 2, "name": "DA26_N2", "x": 8.0, "y": 8.0, "room": "Phòng 3", "sensor": "DHT11", "bus": "EXP_6 (PC01)" },
+    { "id": 3, "name": "DA26_N3", "x": 8.0, "y": 0.0, "room": "Phòng 2", "sensor": "MPU6050", "bus": "I2C0 (PB00/PB01, AD0=0 -> 0x68)" }
+  ],
+  "rooms": [
+    { "id": 1, "name": "Phòng 1", "x_min": 0.0, "x_max": 4.0, "y_min": 0.0, "y_max": 4.0, "color": "#1e3a5f" },
+    { "id": 2, "name": "Phòng 2", "x_min": 4.0, "x_max": 8.0, "y_min": 0.0, "y_max": 4.0, "color": "#1f4e3d" },
+    { "id": 3, "name": "Phòng 3", "x_min": 4.0, "x_max": 8.0, "y_min": 4.0, "y_max": 8.0, "color": "#4c3563" },
+    { "id": 4, "name": "Phòng 4", "x_min": 0.0, "x_max": 4.0, "y_min": 4.0, "y_max": 8.0, "color": "#5e4124" }
+  ]
+}

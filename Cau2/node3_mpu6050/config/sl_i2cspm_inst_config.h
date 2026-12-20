@@ -1,0 +1,29 @@
+#ifndef SL_I2CSPM_INST_CONFIG_H
+#define SL_I2CSPM_INST_CONFIG_H
+
+/* I2C0 100 kHz configuration for BRD4180B + MPU6050 (PB00=EXP7 SCL, PB01=EXP9 SDA). */
+#define SL_I2CSPM_INST_REFERENCE_CLOCK 0
+#define SL_I2CSPM_INST_SPEED_MODE      0
+
+#ifndef SL_I2CSPM_INST_PERIPHERAL
+#define SL_I2CSPM_INST_PERIPHERAL      I2C0
+#endif
+#ifndef SL_I2CSPM_INST_PERIPHERAL_NO
+#define SL_I2CSPM_INST_PERIPHERAL_NO   0
+#endif
+
+#ifndef SL_I2CSPM_INST_SCL_PORT
+#define SL_I2CSPM_INST_SCL_PORT        gpioPortB
+#endif
+#ifndef SL_I2CSPM_INST_SCL_PIN
+#define SL_I2CSPM_INST_SCL_PIN         0
+#endif
+
+#ifndef SL_I2CSPM_INST_SDA_PORT
+#define SL_I2CSPM_INST_SDA_PORT        gpioPortB
+#endif
+#ifndef SL_I2CSPM_INST_SDA_PIN
+#define SL_I2CSPM_INST_SDA_PIN         1
+#endif
+
+#endif /* SL_I2CSPM_INST_CONFIG_H */

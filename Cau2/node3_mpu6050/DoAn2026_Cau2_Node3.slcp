@@ -1,0 +1,18 @@
+# Silicon Labs Project Configuration Tools: slcp, v0, Component selection file.
+sdk: {id: gecko_sdk, version: 4.5.1}
+toolchain_settings: []
+component:
+- {id: EFR32MG21A020F1024IM32}
+- {id: app_log}
+- {id: app_timer}
+- {id: board_control}
+- {id: dmd_memlcd}
+- {id: glib}
+- instance: [inst]
+  id: i2cspm
+- instance: [vcom]
+  id: iostream_usart
+- {id: ls013b7dh03}
+- {id: memlcd_usart}
+ui_hints: {}
+

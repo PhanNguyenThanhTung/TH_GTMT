@@ -1,0 +1,64 @@
+# Define minimal required version of CMake.
+cmake_minimum_required(VERSION "3.25")
+
+# Project definition
+project(
+	Cau2_Node1_AHT20
+	VERSION 1.0
+	LANGUAGES C CXX ASM
+)
+
+# Include the definition of the slc_Cau2_Node1_AHT20 target,
+# which contains the content of the SLC project
+include(Cau2_Node1_AHT20.cmake)
+
+add_executable(Cau2_Node1_AHT20
+    # Add additional sources here
+)
+
+target_include_directories(Cau2_Node1_AHT20 PUBLIC
+    # Add additional include paths here
+)
+
+target_compile_definitions(Cau2_Node1_AHT20 PUBLIC
+    # Add additional macros here
+)
+
+target_compile_options(Cau2_Node1_AHT20 PUBLIC
+    # Set additional compiler flags here
+)
+
+target_link_options(Cau2_Node1_AHT20 PUBLIC
+    # Set additional linker flags here
+)
+
+# Link with the content defined in the SLC project
+target_link_libraries(Cau2_Node1_AHT20 PRIVATE
+    slc_Cau2_Node1_AHT20
+)
+
+# Include managed project content if available
+include(Cau2_Node1_AHT20_project.cmake OPTIONAL RESULT_VARIABLE managed_project)
+if(managed_project)
+    message(STATUS "Using managed project content from ${managed_project}")
+endif()
+
+# Force the gcc linker command
+set_target_properties(Cau2_Node1_AHT20 PROPERTIES LINKER_LANGUAGE C)
+
+# Create .bin, .hex and .s37 artifacts after building the project
+add_custom_command(TARGET Cau2_Node1_AHT20
+    POST_BUILD
+    COMMAND ${CMAKE_OBJCOPY} ${OBJCOPY_SREC_CMD} "$<TARGET_FILE:Cau2_Node1_AHT20>" "$<TARGET_FILE_DIR:Cau2_Node1_AHT20>/$<TARGET_FILE_BASE_NAME:Cau2_Node1_AHT20>.s37"
+    COMMAND ${CMAKE_OBJCOPY} ${OBJCOPY_IHEX_CMD} "$<TARGET_FILE:Cau2_Node1_AHT20>" "$<TARGET_FILE_DIR:Cau2_Node1_AHT20>/$<TARGET_FILE_BASE_NAME:Cau2_Node1_AHT20>.hex"
+    COMMAND ${CMAKE_OBJCOPY} ${OBJCOPY_BIN_CMD}  "$<TARGET_FILE:Cau2_Node1_AHT20>" "$<TARGET_FILE_DIR:Cau2_Node1_AHT20>/$<TARGET_FILE_BASE_NAME:Cau2_Node1_AHT20>.bin" 
+)
+
+# Run post-build pipeline to perform additional post-processing
+if(post_build_command)
+add_custom_command(TARGET Cau2_Node1_AHT20
+    POST_BUILD
+    WORKING_DIRECTORY ${CMAKE_CURRENT_LIST_DIR}/..
+    COMMAND ${post_build_command}
+)
+endif()

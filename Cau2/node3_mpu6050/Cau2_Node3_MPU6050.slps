@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="ASCII"?>
+<model:MDescriptors xmlns:model="http://www.silabs.com/ss/Studio.ecore">
+  <descriptors name="">
+    <properties key="projectCommon.sdkId" value="com.silabs.sdk.stack.super:4.5.1._-1987071416"/>
+    <properties key="universalConfig.relativeWorkspacePath" value="../DoAn2026_Cau2_Node3.slcw"/>
+    <properties key="universalConfig.generationDirectory" value="emptyWorkspaceOutput"/>
+    <properties key="projectCommon.boardIds" value="com.silabs.board.none:0.0.0"/>
+    <properties key="projectCommon.kitId" value=""/>
+    <properties key="projectCommon.partId" value="mcu.arm.efr32.mg21.efr32mg21a020f1024im32"/>
+    <properties key="universalConfig.toolchainCompatibility" value="iar gcc"/>
+    <properties key="universalConfig.compSelProjInstanceId" value="1796976616977"/>
+    <properties key="projectCommon.overwriteCopiedSources" value="false"/>
+    <properties key="projectCommon.importModeId" value="LINK"/>
+  </descriptors>
+</model:MDescriptors>

@@ -1,0 +1,28 @@
+set(SDK_PATH "/home/artorius/SimplicityStudio/SDKs/simplicity_sdk")
+set(COPIED_SDK_PATH "")
+set(PKG_PATH "/home/artorius/.silabs/slt/installs")
+
+add_library(slc_ OBJECT
+    "../autogen/gatt_db.c"
+)
+
+target_include_directories(slc_ PUBLIC
+   "../autogen"
+)
+
+target_compile_definitions(slc_ PUBLIC
+)
+
+target_link_libraries(slc_ PUBLIC
+    "-Wl,--start-group"
+    "-Wl,--end-group"
+)
+target_compile_options(slc_ PUBLIC
+)
+
+set(post_build_command )
+
+target_link_options(slc_ INTERFACE
+)
+
+# BEGIN_SIMPLICITY_STUDIO_METADATA=eJy1Vetu2jAUfpUoPydmJ+lla0SpJkpXtjIQhEpTXUXGMeAtiSPH6UWId99xbtCuq7pJk5Cxz9X+zndONvZkOv4y6AfhdDwObN/eEHs6uPoUDK8H4b6K2D6xESL21u60PrPxfNofzMCte/aQxNYdV7mQ6SmxXeQQ2+Ipk5FIVyCYBxfvPxL7rEfSbqbkD860Bf8ZV/pxxuAfbGo5scHIsrpLGUdcWSlNjJIWWq54WiuNWsS8Ua6o1mG0QAySFkqAxGh9vJYJx1RpqUSR40vJwoBm+PKrG36jySEOLsPPwSjAkyox7tPCw6mMuBdGa+26uE6K9+Lj1/Kv/3P+dZO/iyt0qgOT6VKsCkU1oN/c6ZwvaREDmlZMFzx+IllIqqK+TDLwWIhY6EdQM5mgXIBxjko9SmXKfQc5ZS0zeMZzj4QViKoE8aU68FCy8txqa3bU8Zyl63iHIjnwwF9LGbM1FenzIKDLo5+vXAa0KNeUwSpg73uOd4SO0QEKTz4cO+6Re+LsWBHxnCmRGSB6Xbx/qmB7ApUhI65ZB3tg9mw4mlwN+8PgezgL5ufDcTgan8+vSo7fQG8sChFrkQ4eWFxAcOiKm9sOsRVP5B2P4Likcc47reFMFopVdi2F99nU+V0KNTYhExkVMS/brmkYfzQqhRb0Wpr7tfSUEGKvtc58jO/v7xvUAECc5w21EGdScWNp1Tcr3bQqKqGIynPBUJUX5VwXGaIZwB4uoPAGNYRWjJXmWZQ88e+REl2RAixmAuRAF625qrKgd2bFxqiFu3lLr8SgvhO81kTc3r5Yicn5qB01hDwfNiB5cdyQ3cABk7o33vJOE/GVCQVxwQB+9ZzaBd+bVK1RYwpTYWe4xwMQtnWpUDUiiMKBqTxqhfitMdf/FnM3V3aisqoRn1C9hmM13nJdREL6TTVx++Yq2F5XkT/0FXxDJoNpMCxba2PGADB9Y4iSU2ilmZbs5zVVgi5i6B9i1LBstmbdlqRpx9lfOZrvF1RT8OgCgMtNX9/a21/Bs2Qk=END_SIMPLICITY_STUDIO_METADATA

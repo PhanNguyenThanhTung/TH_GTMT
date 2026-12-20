@@ -1,0 +1,11 @@
+#CRC Codes for initially generated config files -- do not modify!
+app_log_config.h=-508530382
+dmadrv_config.h=281221886
+emlib_core_debug_config.h=1524820012
+glib_config.h=1320220439
+sl_board_control_config.h=-239217504
+sl_iostream_usart_vcom_config.h=-491337051
+sl_memlcd_usart_config.h=-457023139
+sl_memory_config.h=-995392215
+sl_power_manager_config.h=-1985446573
+sl_sleeptimer_config.h=847044378

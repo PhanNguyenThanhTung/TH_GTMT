@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Teal rounded background -->
+    <path
+        android:fillColor="#1B5E7A"
+        android:pathData="M18,6h72a12,12 0 0,1 12,12v72a12,12 0 0,1 -12,12h-72a12,12 0 0,1 -12,-12v-72a12,12 0 0,1 12,-12z" />
+    <!-- 4-room floor plan -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.94"
+        android:pathData="M24,24h60v60h-60z" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3"
+        android:pathData="M24,24h60v60h-60z M54,24v60 M24,54h60" />
+    <!-- 3 green BLE beacons at (0,8), (8,8), (8,0) -->
+    <path
+        android:fillColor="#689F38"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:pathData="M24,24m-7,0a7,7 0 1,0 14,0a7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#689F38"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:pathData="M84,24m-7,0a7,7 0 1,0 14,0a7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#689F38"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:pathData="M84,84m-7,0a7,7 0 1,0 14,0a7,7 0 1,0 -14,0" />
+    <!-- Red user marker -->
+    <path
+        android:fillColor="#EF5350"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M44,40m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0" />
+</vector>
